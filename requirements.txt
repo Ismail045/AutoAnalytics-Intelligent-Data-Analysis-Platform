@@ -1,0 +1,6 @@
+streamlit
+pandas
+openpyxl
+plotly
+psycopg[binary]
+sqlalchemy>=2.0
