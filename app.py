@@ -64,7 +64,7 @@ def sample_data():
 
 
 st.set_page_config(page_title="Retail Dashboard", layout="wide")
-st.title("Retail Sales & Inventory: Data Analysis")
+st.title("AutoAnalytics: Intelligent Data Analysis Platform")
 data = load()
 products, sales = data["Products"], data["Sales"]
 def dashboard():
